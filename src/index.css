@@ -1,0 +1,12 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+.card { @apply bg-panel rounded-2xl p-4 shadow-inner; box-shadow: inset 0 0 0 1px #222; }
+.badge { @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/50 border border-zinc-800; }
+.btn-brand { @apply rounded-xl font-bold text-black bg-brand px-6 py-3 shadow-[0_0_24px_rgba(255,212,0,.25)]; }
+.input { @apply bg-black/60 rounded-xl border border-zinc-800 px-4 h-14 w-full outline-none; }
+.navbtn { @apply flex flex-col items-center justify-center gap-1 px-4 py-2; }
+.active { filter: drop-shadow(0 0 10px rgba(255,212,0,.5)); }
